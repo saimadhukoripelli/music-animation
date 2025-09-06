@@ -1,0 +1,75 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+.main{
+    height: 700px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    width: 200px;
+    display: flex;
+    gap: 10px;
+}
+.container>.child{
+    border: 2px solid brown;
+    width: 20px;
+    height: 100px;
+    transition: all 3s ease;
+   animation-name: music;
+   animation-duration: 1s;
+   border-radius: 10px;
+   animation-iteration-count: infinite;
+background-color: black;
+
+}
+.child1{
+   animation-name: music;
+    animation-delay: 0.1s;
+}
+.child2{
+   animation-name: music;
+    animation-delay: 0.5s;
+}
+.child3{
+   animation-name: music;
+    animation-delay: 0.3s;
+}
+.child4{
+   animation-name: music;
+    animation-delay: 0.8s;
+}
+.child5{
+   animation-name: music;
+    animation-delay: 0.4s;
+}
+.child6{
+   animation-name: music;
+    animation-delay: 0.6s;
+}
+.child7{
+   animation-name: music;
+    animation-delay: 0.1s;
+}
+.child8{
+   animation-name: music;
+    animation-delay: 0.7s;
+}
+.child9{
+   animation-name: music;
+    animation-delay: 0.2s;
+}
+@keyframes music{
+     0%{
+background-color: black;
+  /* transform: scaley(1); */
+     }
+     40%{
+background-color:black;
+ transform: scaley(3);
+
+     }
+}
